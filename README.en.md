@@ -1,6 +1,6 @@
 # paper-pixel-rts
 
-[中文](README.md) | **English** | [Join the community](#join-the-community)
+[中文](README.md) | **English** | [Join the community](#join-the-community) | [Website: Tooliva AI](https://toolivaai.com)
 
 ![Arc tower firing](media/battle.gif)
 
@@ -36,6 +36,8 @@ The interface follows your browser's language. Add `?lang=en` or `?lang=zh` to t
 
 > Use paper-pixel-units to make an anti-air truck
 
+Only want the skill? Download it free from [Tooliva AI](https://toolivaai.com/skills/4), no sign-in needed.
+
 Drawing the four views needs an image-generation tool. See the [skill guide](skill/paper-pixel-units/README.en.md) for details. The skill's internal instructions and its viewer are in Chinese; agents follow them fine when you write in English.
 
 ## Join the community
@@ -47,6 +49,19 @@ Made a unit of your own? Slices coming out crooked? Curious what others are buil
 Scan the left code for Telegram or the right one for WeChat, or [join on Telegram here](https://t.me/+nl9tf8QoX2E4ZWY1).
 
 The WeChat code is replaced from time to time. If it has expired, join on Telegram or open an issue and we will update it.
+
+## More tools for game art
+
+This project is made by the team behind [Tooliva AI](https://toolivaai.com), online art tools for game developers that run in your browser:
+
+| What you want to do | Tool |
+|---|---|
+| Animate a character | [Animation Editor](https://toolivaai.com/character-workbench/studio) |
+| Cut a sheet into separate sprites | [Sprite Cutter](https://toolivaai.com/tools/sprite-cutter) |
+| Pack loose images into an atlas | [Sprite Sheet Packer](https://toolivaai.com/tools/texture-packer) |
+| Turn a video into frames | [Video to Frames](https://toolivaai.com/video-to-frames) |
+| Remove an image background | [Background Removal](https://toolivaai.com/smart-matting) |
+| Find more game development skills | [Skill library](https://toolivaai.com/skills) |
 
 ## Change the code
 

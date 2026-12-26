@@ -1,6 +1,6 @@
 # 纸片像素风 RTS 演示 · paper-pixel-rts
 
-**中文** | [English](README.en.md) | [加入交流群](#加入交流群)
+**中文** | [English](README.en.md) | [加入交流群](#加入交流群) | [官网 Tooliva AI](https://toolivaai.com/zh)
 
 ![磁暴塔放电](media/battle.gif)
 
@@ -36,6 +36,8 @@
 
 > 用 paper-pixel-units 做一辆防空车
 
+只想要 skill，不想下载整个仓库？可以在 [Tooliva AI 的 Skill 页面](https://toolivaai.com/zh/skills/4)免费下载，不用登录。
+
 画四视图需要能生成图片的工具。详细用法见 [skill 说明](skill/paper-pixel-units/README.md)。
 
 ## 加入交流群
@@ -47,6 +49,19 @@
 微信扫左边，Telegram 扫右边，也可以[点这里加入 Telegram 群](https://t.me/+nl9tf8QoX2E4ZWY1)。
 
 微信群二维码会定期更换。扫码提示过期的话，可以先进 Telegram 群，或提一个 Issue 提醒我们更新。
+
+## 更多做游戏素材的工具
+
+这个项目由 [Tooliva AI](https://toolivaai.com/zh) 团队制作。我们做的是给游戏开发者用的在线素材工具，打开浏览器就能用：
+
+| 你想做的事 | 工具 |
+|---|---|
+| 做角色动画 | [角色动画编辑器](https://toolivaai.com/zh/character-workbench/studio) |
+| 把一张大图切成单个素材 | [精灵图切割](https://toolivaai.com/zh/tools/sprite-cutter) |
+| 把零散图片打包成图集 | [智能精灵图打包](https://toolivaai.com/zh/tools/texture-packer) |
+| 把视频变成序列帧 | [视频转序列帧](https://toolivaai.com/zh/video-to-frames) |
+| 抠掉图片背景 | [智能抠图](https://toolivaai.com/zh/smart-matting) |
+| 找更多游戏开发 skill | [Skill 资源库](https://toolivaai.com/zh/skills) |
 
 ## 改代码
 
