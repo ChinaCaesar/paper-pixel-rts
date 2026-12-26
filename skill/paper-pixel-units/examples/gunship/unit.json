@@ -1,0 +1,27 @@
+{
+  "title": "垂直起降炮艇",
+  "kind": "air",
+  "team": "ally",
+  "weapon": "missile",
+  "altitude": 46,
+  "parts": [
+    {
+      "id": "body",
+      "size": 52,
+      "muzzles": [[18, 10, 14], [-18, 10, 14]],
+      "describe": "a sci-fi VTOL gunship fuselage without engines, gunmetal grey hull with bright orange panels, large rounded cyan glass cockpit at the front, short stub wings on both sides with flat engine mounts at the tips, twin tail fins, nose cannon"
+    },
+    {
+      "id": "duct",
+      "size": 18,
+      "round": true,
+      "parent": "body",
+      "mounts": [[30, 8, -3.5], [-30, 8, -3.5]],
+      "pivot": [0, 0],
+      "motion": "spin",
+      "spinRadius": 9,
+      "jet": true,
+      "describe": "a single round ducted fan engine pod for a sci-fi VTOL, orange outer ring, dark grey fan blades inside, gunmetal nozzle at the bottom, cyan glow ring"
+    }
+  ]
+}

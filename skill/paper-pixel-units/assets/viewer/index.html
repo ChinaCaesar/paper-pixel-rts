@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>纸片像素单位</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: dark; font: 14px/1.4 "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b1018; color: #e8eef6; }
+  canvas { display: block; image-rendering: pixelated; touch-action: none; }
+  #bar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+         justify-content: center; padding: 12px; background: #101824e6; }
+  button, select { font: inherit; min-height: 36px; padding: 0 14px; color: inherit; background: #223046; border: 1px solid #3b4d68; border-radius: 6px; cursor: pointer; }
+  button:hover, select:hover { background: #2d3f5b; }
+  button[aria-pressed="true"] { background: #b84716; border-color: #e8642c; }
+  button:disabled { opacity: .45; cursor: default; }
+  button:focus-visible, select:focus-visible { outline: 2px solid #56d6e8; outline-offset: 2px; }
+  #stat { position: fixed; left: 12px; top: 12px; padding: 6px 10px; background: #101824cc; border-radius: 6px; }
+  #error { position: fixed; inset: 0; display: grid; place-content: center; padding: 24px; background: #0b1018; white-space: pre-wrap; }
+  [hidden], body.clean #bar, body.clean #stat { display: none !important; }
+</style>
+<script type="importmap">{ "imports": { "three": "./lib/three.module.min.js" } }</script>
+</head>
+<body>
+<canvas id="view" aria-label="单位预览"></canvas>
+<div id="stat" role="status">加载中…</div>
+<div id="bar" role="toolbar" aria-label="动作"></div>
+<div id="error" role="alert" hidden></div>
+<script type="module" src="./app/main.js"></script>
+</body>
+</html>

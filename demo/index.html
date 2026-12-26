@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>paper-pixel-rts</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #0b1018; overflow: hidden; font-family: "Microsoft YaHei", system-ui, sans-serif; }
+      #view { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); image-rendering: pixelated; display: block; cursor: grab; }
+      #view:active { cursor: grabbing; }
+      #bar { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); display: flex; gap: 8px; white-space: nowrap; }
+      button { border: 1px solid #3b4a63; background: #131c2ae6; color: #dbe7f8; font: inherit; font-size: 14px; padding: 9px 13px; cursor: pointer; }
+      button:hover { border-color: #ff9a3a; }
+      button.on { background: #e8642c; border-color: #ffb46a; color: #fff; }
+      kbd { font: 12px monospace; opacity: 0.65; margin-right: 6px; }
+      #caption { position: absolute; left: 0; right: 0; bottom: 78px; text-align: center; color: #fff; font-size: 26px; font-weight: 700;
+                 text-shadow: 0 2px 0 #10182a, 0 0 12px #10182acc; opacity: 0; transition: opacity 0.25s; pointer-events: none; }
+      #caption.on { opacity: 1; }
+      #hint, #stat { position: absolute; top: 12px; color: #21324d; font-size: 13px; pointer-events: none; }
+      #hint { left: 14px; } #stat { right: 14px; font-family: monospace; }
+      #loading { position: absolute; inset: 0; display: grid; place-items: center; color: #cfe3ff; }
+      .clean #bar, .clean #hint, .clean #stat, .clean #caption { display: none; }
+    </style>
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="hint"></div>
+    <div id="stat"></div>
+    <div id="caption"></div>
+    <div id="bar"></div>
+    <div id="loading"></div>
+    <script type="module" src="/src/classic/main.ts"></script>
+  </body>
+</html>

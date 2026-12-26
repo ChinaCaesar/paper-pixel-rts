@@ -1,0 +1,191 @@
+{
+  "tank-ally-hull": {
+    "file": "tank-ally-hull.png",
+    "slices": 29,
+    "w": 54,
+    "h": 71,
+    "source": "assets/source/views-adjusted/tank-ally-hull.png"
+  },
+  "tank-ally-turret": {
+    "file": "tank-ally-turret.png",
+    "slices": 24,
+    "w": 31,
+    "h": 49,
+    "source": "assets/source/views/tank-ally-turret.png"
+  },
+  "tank-enemy-hull": {
+    "file": "tank-enemy-hull.png",
+    "slices": 34,
+    "w": 59,
+    "h": 81,
+    "source": "assets/source/views-adjusted/tank-enemy-hull.png"
+  },
+  "tank-enemy-turret": {
+    "file": "tank-enemy-turret.png",
+    "slices": 25,
+    "w": 31,
+    "h": 54,
+    "source": "assets/source/views/tank-enemy-turret.png"
+  },
+  "gunship-body": {
+    "file": "gunship-body.png",
+    "slices": 41,
+    "w": 67,
+    "h": 79,
+    "source": "assets/source/views/gunship-body.png"
+  },
+  "gunship-duct": {
+    "file": "gunship-duct.png",
+    "slices": 21,
+    "w": 27,
+    "h": 27,
+    "source": "assets/source/views-adjusted/gunship-duct.png"
+  },
+  "prop-pine-a": {
+    "file": "prop-pine-a.png",
+    "slices": 36,
+    "w": 28,
+    "h": 28,
+    "source": "assets/source/views/prop-pine-a.png"
+  },
+  "prop-pine-b": {
+    "file": "prop-pine-b.png",
+    "slices": 23,
+    "w": 25,
+    "h": 23,
+    "source": "assets/source/views/prop-pine-b.png"
+  },
+  "prop-pine-c": {
+    "file": "prop-pine-c.png",
+    "slices": 62,
+    "w": 34,
+    "h": 33,
+    "source": "assets/source/views/prop-pine-c.png"
+  },
+  "prop-rock-a": {
+    "file": "prop-rock-a.png",
+    "slices": 19,
+    "w": 23,
+    "h": 23,
+    "source": "assets/source/views/prop-rock-a.png"
+  },
+  "prop-rock-b": {
+    "file": "prop-rock-b.png",
+    "slices": 29,
+    "w": 37,
+    "h": 35,
+    "source": "assets/source/views/prop-rock-b.png"
+  },
+  "prop-rock-c": {
+    "file": "prop-rock-c.png",
+    "slices": 9,
+    "w": 14,
+    "h": 14,
+    "source": "assets/source/views/prop-rock-c.png"
+  },
+  "prop-windsock": {
+    "file": "prop-windsock.png",
+    "slices": 29,
+    "w": 9,
+    "h": 24,
+    "source": "assets/source/views/prop-windsock.png"
+  },
+  "prop-barricade": {
+    "file": "prop-barricade.png",
+    "slices": 37,
+    "w": 63,
+    "h": 40,
+    "source": "assets/source/views/prop-barricade.png"
+  },
+  "prop-crates": {
+    "file": "prop-crates.png",
+    "slices": 31,
+    "w": 31,
+    "h": 29,
+    "source": "assets/source/views/prop-crates.png"
+  },
+  "prop-barrels": {
+    "file": "prop-barrels.png",
+    "slices": 20,
+    "w": 20,
+    "h": 19,
+    "source": "assets/source/views/prop-barrels.png"
+  },
+  "airship-hull": {
+    "file": "airship-hull.png",
+    "slices": 117,
+    "w": 164,
+    "h": 301,
+    "source": "assets/source/views-adjusted/airship-hull.png + tools/refine_classic.py"
+  },
+  "airship-duct": {
+    "file": "airship-duct.png",
+    "slices": 27,
+    "w": 49,
+    "h": 50,
+    "source": "assets/source/views-adjusted/airship-duct.png"
+  },
+  "airship-bomb": {
+    "file": "airship-bomb.png",
+    "slices": 15,
+    "w": 12,
+    "h": 26,
+    "source": "assets/source/views-adjusted/airship-bomb.png"
+  },
+  "arc-tower": {
+    "file": "arc-tower.png",
+    "slices": 93,
+    "w": 75,
+    "h": 82,
+    "source": "assets/source/views-adjusted/arc-tower.png + tools/refine_classic.py"
+  },
+  "arc-ring": {
+    "file": "arc-ring.png",
+    "slices": 13,
+    "w": 51,
+    "h": 51,
+    "source": "assets/source/views-adjusted/arc-ring.png"
+  },
+  "arc-crown": {
+    "file": "arc-crown.png",
+    "slices": 56,
+    "w": 71,
+    "h": 71,
+    "source": "tools/refine_classic.py (after assets/source/views/arc-crown.png)"
+  },
+  "base-vehicle": {
+    "file": "base-vehicle.png",
+    "slices": 62,
+    "w": 76,
+    "h": 131,
+    "source": "assets/source/views-adjusted/base-vehicle.png"
+  },
+  "base-yard": {
+    "file": "base-yard.png",
+    "slices": 76,
+    "w": 124,
+    "h": 151,
+    "source": "assets/source/views-adjusted/base-yard.png"
+  },
+  "base-crane-low": {
+    "file": "base-crane-low.png",
+    "slices": 28,
+    "w": 26,
+    "h": 91,
+    "source": "assets/source/views-adjusted/base-crane-low.png"
+  },
+  "base-crane-high": {
+    "file": "base-crane-high.png",
+    "slices": 78,
+    "w": 29,
+    "h": 84,
+    "source": "assets/source/views-adjusted/base-crane-high.png"
+  },
+  "base-panel": {
+    "file": "base-panel.png",
+    "slices": 30,
+    "w": 10,
+    "h": 104,
+    "source": "tools/refine_classic.py"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "主战坦克",
+  "kind": "ground",
+  "team": "ally",
+  "weapon": "shell",
+  "parts": [
+    {
+      "id": "hull",
+      "size": 48,
+      "describe": "a compact futuristic main battle tank hull without turret, bright orange armor with gunmetal grey tracks and side skirts, white hazard stripes, flat round turret ring on top centre, wide tracks"
+    },
+    {
+      "id": "turret",
+      "size": 32,
+      "parent": "hull",
+      "mount": "auto",
+      "pivot": "auto",
+      "motion": "aim",
+      "pop": true,
+      "describe": "a futuristic tank turret with one long thick cannon barrel (at least 3 px thick), bright orange armor, gunmetal grey barrel, small cyan sensor window; turret ring centred in the view"
+    }
+  ]
+}
