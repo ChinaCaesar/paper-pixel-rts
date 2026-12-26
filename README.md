@@ -42,10 +42,9 @@
 
 做出了自己的单位、切片切歪了，或者想看看别人做了什么，都欢迎进群聊。两个群选你顺手的就行。
 
-| 微信群 | Telegram 群 |
-|:---:|:---:|
-| <img src="media/community/group-qr-1.png" width="240" alt="微信交流群二维码"> | <a href="https://t.me/+nl9tf8QoX2E4ZWY1"><img src="media/community/group-qr-2.png" width="240" alt="Telegram 交流群二维码"></a> |
-| 微信扫一扫进群 | 扫码，或[点这里加入](https://t.me/+nl9tf8QoX2E4ZWY1) |
+<img src="media/community/join-zh.png" width="520" alt="左边是微信群二维码，右边是 Telegram 群二维码">
+
+微信扫左边，Telegram 扫右边，也可以[点这里加入 Telegram 群](https://t.me/+nl9tf8QoX2E4ZWY1)。
 
 微信群二维码会定期更换。扫码提示过期的话，可以先进 Telegram 群，或提一个 Issue 提醒我们更新。
 

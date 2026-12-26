@@ -42,10 +42,9 @@ Drawing the four views needs an image-generation tool. See the [skill guide](ski
 
 Made a unit of your own? Slices coming out crooked? Curious what others are building? Come and chat. Pick whichever app you already use.
 
-| Telegram | WeChat |
-|:---:|:---:|
-| <a href="https://t.me/+nl9tf8QoX2E4ZWY1"><img src="media/community/group-qr-2.png" width="240" alt="QR code for the Telegram group"></a> | <img src="media/community/group-qr-1.png" width="240" alt="QR code for the WeChat group"> |
-| Scan, or [join here](https://t.me/+nl9tf8QoX2E4ZWY1) | Scan with WeChat |
+<img src="media/community/join-en.png" width="520" alt="Left: QR code for the Telegram group. Right: QR code for the WeChat group">
+
+Scan the left code for Telegram or the right one for WeChat, or [join on Telegram here](https://t.me/+nl9tf8QoX2E4ZWY1).
 
 The WeChat code is replaced from time to time. If it has expired, join on Telegram or open an issue and we will update it.
 
