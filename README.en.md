@@ -44,7 +44,7 @@ Made a unit of your own? Slices coming out crooked? Curious what others are buil
 
 | Telegram | WeChat |
 |:---:|:---:|
-| <a href="https://t.me/+nl9tf8QoX2E4ZWY1"><img src="media/community/telegram.png" width="240" alt="QR code for the Telegram group"></a> | <img src="media/community/wechat.png" width="240" alt="QR code for the WeChat group"> |
+| <a href="https://t.me/+nl9tf8QoX2E4ZWY1"><img src="media/community/group-qr-2.png" width="240" alt="QR code for the Telegram group"></a> | <img src="media/community/group-qr-1.png" width="240" alt="QR code for the WeChat group"> |
 | Scan, or [join here](https://t.me/+nl9tf8QoX2E4ZWY1) | Scan with WeChat |
 
 The WeChat code is replaced from time to time. If it has expired, join on Telegram or open an issue and we will update it.

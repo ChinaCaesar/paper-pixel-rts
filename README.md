@@ -44,7 +44,7 @@
 
 | 微信群 | Telegram 群 |
 |:---:|:---:|
-| <img src="media/community/wechat.png" width="240" alt="微信交流群二维码"> | <a href="https://t.me/+nl9tf8QoX2E4ZWY1"><img src="media/community/telegram.png" width="240" alt="Telegram 交流群二维码"></a> |
+| <img src="media/community/group-qr-1.png" width="240" alt="微信交流群二维码"> | <a href="https://t.me/+nl9tf8QoX2E4ZWY1"><img src="media/community/group-qr-2.png" width="240" alt="Telegram 交流群二维码"></a> |
 | 微信扫一扫进群 | 扫码，或[点这里加入](https://t.me/+nl9tf8QoX2E4ZWY1) |
 
 微信群二维码会定期更换。扫码提示过期的话，可以先进 Telegram 群，或提一个 Issue 提醒我们更新。
